@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Groqi</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Groqi</h1>
+    </header>
+    <main>
+        <section id="conversation">
+            <h2>Chat Conversation</h2>
+            <div id="chat-box">
+                <!-- Chat messages will appear here -->
+            </div>
+            <input type="text" id="message-input" placeholder="Type your message...">
+            <button id="send-button">Send</button>
+        </section>
+        <section id="file-browser">
+            <h2>File Browser</h2>
+            <ul id="file-list">
+                <!-- Dynamically loaded file list will appear here -->
+            </ul>
+        </section>
+        <section id="code-syntax-highlighting">
+            <h2>Code Syntax Highlighting</h2>
+            <pre><code class="language-javascript">
+// Sample JavaScript code for syntax highlighting
+const helloWorld = () => {
+    console.log('Hello, world!');
+};
+            </code></pre>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Groqi. All rights reserved.</p>
+    </footer>
+</body>
+</html>
